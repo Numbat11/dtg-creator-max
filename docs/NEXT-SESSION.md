@@ -4,7 +4,7 @@
 > AI) reads this first and knows exactly where things stand. Keep it short and
 > current; history belongs in the decision log, not here.
 
-**Last updated**: 2026-11-25 (PRD-001 to PRD-008 written; docs in the hybrid structure; desktop app v1 shipped)
+**Last updated**: 2027-01-01 (checked, nothing changed since 2026-11-25; work continues on the iMac. Before that: PRD-001 to PRD-008 written; docs in the hybrid structure; desktop app v1 shipped)
 
 ## Published
 

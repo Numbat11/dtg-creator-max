@@ -4,7 +4,7 @@
 > Regenerate with: `npm run generate:docs-index`
 > Drift is blocked at pre-commit by `scripts/verify-docs-index.ts`.
 
-**Last Generated:** 2026-11-24
+**Last Generated:** 2027-01-01
 **Total Documents:** 16
 
 ---
